@@ -1,0 +1,32 @@
+<!-- 버튼 눌러서 경고창 띄우기 -->
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=
+    , initial-scale=1.0"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- 
+    on: 할때마다 
+    alert: 경고창 띄우기
+    -->
+    <button onclick="alert('hello world')">헬로</button>
+    <p id="msg">클릭하기 전</p>
+    <button id="btn">클릭미</button>
+    <script>
+      // 주석
+
+      const btn = document.querySelector("#btn");
+      // msg 클릭 후 메세지 변환
+      btn.addEventListener("click", () => {
+        alert("클릭");
+        document.querySelector("#msg").textContent = "클릭했습니다.";
+      });
+    </script>
+  </body>
+</html>
